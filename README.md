@@ -12,6 +12,13 @@ Organisation profile for Ecosystem Indicators Workflows initiative
                     <sub><b>José R. Ferrer Paris</b></sub>
                 </a>
             </td>
+            <td align="center">
+                <a href="https://github.com/egouldo">
+                    <img src="https://avatars.githubusercontent.com/u/8400682?v=4" width="100;" alt="egouldo"/>
+                    <br />
+                    <sub><b>Elliot Gould</b></sub>
+                </a>
+            </td>
 		</tr>
 	<tbody>
 </table>
