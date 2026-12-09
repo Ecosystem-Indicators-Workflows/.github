@@ -41,7 +41,7 @@ Some examples of the application of these tools for Australian terrestrial ecosy
 |Western Australia|[WAVSA-XREF](https://github.com/Ecosystem-Indicators-Workflows/WAVSA-XREF)||[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24207312.svg)](https://doi.org/10.5281/zenodo.24207312)
 |Queensland|[QLDREDD](https://github.com/Ecosystem-Indicators-Workflows/QLDREDD)||[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24522285.svg)](https://doi.org/10.5281/zenodo.24522285)||
 |Northern Territory|[VSNT](https://github.com/Ecosystem-Indicators-Workflows/VSNT)||[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24462545.svg)](https://doi.org/10.5281/zenodo.24462545)||
-|New South Wales|[NSWPCT-XREF](https://github.com/Ecosystem-Indicators-Workflows/NSWPCT-XREF)||[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24456935.svg)](https://doi.org/10.5281/zenodo.24456935)|[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24518245.svg)](https://doi.org/10.5281/zenodo.24518245)|
+|New South Wales|[NSWPCT-XREF](https://github.com/Ecosystem-Indicators-Workflows/NSWPCT-XREF)||[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24398849.svg)](https://doi.org/10.5281/zenodo.24398849)|[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24518245.svg)](https://doi.org/10.5281/zenodo.24518245)|
 |Victoria|[VICEVC-XREF](https://github.com/Ecosystem-Indicators-Workflows/VICEVC-XREF)||||
 |South Australia|[SAPEVEG-XREF](https://github.com/Ecosystem-Indicators-Workflows/SAPEVEG-XREF)||||
 |Australian Capital Territory|[ACT-XREF](https://github.com/Ecosystem-Indicators-Workflows/ACT-XREF)||||
