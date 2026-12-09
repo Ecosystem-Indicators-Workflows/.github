@@ -7,14 +7,11 @@ This GitHub organisation contain repositories for research projects associated w
 <a dhref="https://www.flickr.com/photos/199798864@N08/53488067619/in/dateposted-public"><img src="https://live.staticflickr.com/65535/53488067619_72e04e487f_n.jpg" width="128" height="96" alt="Paseo-por-Bundeena"/></a>
 <a dhref="https://www.flickr.com/photos/199798864@N08/55096784168/in/dateposted-public"><img src="https://live.staticflickr.com/65535/55096784168_d6da0b28ca_m.jpg" width="128" height="96" alt="Wisky Bay"/></a>
 
-We aim to provide modular, fit-for-purpose toolbox that supports the development of ecosystem-specific indicators. Learn more about the project at <https://ardc.edu.au/project/ecosystem-indicator-workflows/>.
+We aim to provide a modular, fit-for-purpose toolbox that supports the development of ecosystem-specific indicators. Learn more about the project at <https://ecosystem-indicators-workflows.github.io/> and <https://ardc.edu.au/project/ecosystem-indicator-workflows/>.
 
 ## Members
 
 This GitHub organisation was created by [José R. Ferrer-Paris](https://github.com/jrfep).
-
-<!-- readme: jrfep,collaborators,contributors -start -->
-<!-- readme: jrfep,collaborators,contributors -end -->
 
 ## Work in progress
 
@@ -38,15 +35,18 @@ We have developed several tools to assist on cross-referencing ecosystem classif
 
 Some examples of the application of these tools for Australian terrestrial ecosystems are here:
 
-|State or territories|Repository|Documentation|Outputs|
-|---|---|---|---|
-|Tasmania|[TASVEG-XREF](https://github.com/Ecosystem-Indicators-Workflows/TASVEG-XREF)|[Quarto ebook](https://ecosystem-indicators-workflows.github.io/TASVEG-XREF/)|[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24034201.svg)](https://doi.org/10.5281/zenodo.24034201)|
+|State or territories|Repository|Documentation|Outputs|Outputs|
+|---|---|---|---|---|
+|Tasmania|[TASVEG-XREF](https://github.com/Ecosystem-Indicators-Workflows/TASVEG-XREF)|[Quarto ebook](https://ecosystem-indicators-workflows.github.io/TASVEG-XREF/)|[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24034201.svg)](https://doi.org/10.5281/zenodo.24034201)||
 |Western Australia|[WAVSA-XREF](https://github.com/Ecosystem-Indicators-Workflows/WAVSA-XREF)||[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24207312.svg)](https://doi.org/10.5281/zenodo.24207312)
-|Queensland|[QLDREDD](https://github.com/Ecosystem-Indicators-Workflows/QLDREDD)|||
-|Northern Territory|[VSNT](https://github.com/Ecosystem-Indicators-Workflows/VSNT)|||
-|New South Wales|[NSWPCT-XREF](https://github.com/Ecosystem-Indicators-Workflows/NSWPCT-XREF)|| [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24398849.svg)](https://doi.org/10.5281/zenodo.24398849) |
+|Queensland|[QLDREDD](https://github.com/Ecosystem-Indicators-Workflows/QLDREDD)||[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24522285.svg)](https://doi.org/10.5281/zenodo.24522285)||
+|Northern Territory|[VSNT](https://github.com/Ecosystem-Indicators-Workflows/VSNT)||[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24462545.svg)](https://doi.org/10.5281/zenodo.24462545)||
+|New South Wales|[NSWPCT-XREF](https://github.com/Ecosystem-Indicators-Workflows/NSWPCT-XREF)||[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24398849.svg)](https://doi.org/10.5281/zenodo.24398849)|[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24518245.svg)](https://doi.org/10.5281/zenodo.24518245)|
+|Victoria|[VICEVC-XREF](https://github.com/Ecosystem-Indicators-Workflows/VICEVC-XREF)||||
+|South Australia|[SAPEVEG-XREF](https://github.com/Ecosystem-Indicators-Workflows/SAPEVEG-XREF)||||
+|Australian Capital Territory|[ACT-XREF](https://github.com/Ecosystem-Indicators-Workflows/ACT-XREF)||||
 
-These contributions will inform asynthesis of [terrestrial ecosystem maps for Australia](https://github.com/Ecosystem-Indicators-Workflows/ecosystems-map-synthesis).
+These contributions will inform a synthesis of [terrestrial ecosystem maps for Australia](https://github.com/Ecosystem-Indicators-Workflows/ecosystems-map-synthesis).
 
 For a full list of repositories tagged as *xref-workflows* in our organisation see [here]([https://github.com/search?q=topic%3Aecosystem-specific-indicator+org%3AEcosystem-Indicators-Workflows&type=Repositories](https://github.com/search?q=topic%3Axref-workflow+org%3AEcosystem-Indicators-Workflows&type=Repositories)).
 
